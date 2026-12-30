@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Strata, Lay Counter</title>
+<meta name="claude:search" content="A product site and working dashboard for Strata, a lay counter: a small wooden sensor device that measures how high fabric is stacked on a cutting table and counts its layers. Scroll to turn the prototype through 360 degrees and pull it apart, then open the dashboard for live height, time study, fabrics, tables and records. Soft black, layered reds and a touch of yellow, with heavy condensed headings, 3D renders and line drawings.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Strata, a lay counter, measures fabric lay height while it is being laid, counts the layers and warns at 2.5 inches.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23fff' d='M0 0h32v32H0z'/%3E%3Cpath stroke='%23e63946' stroke-width='4' d='M3 6h26M3 16h26M3 26h26'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css"></head><body>
+<header id="bar"><a class="logo" href="#home">Strata</a><nav id="nav" aria-label="Main"></nav><div id="tools"></div></header>
+
+<main id="story">
+<canvas id="stage" aria-label="3D model of the Lay Counter prototype"></canvas><svg id="ink" aria-hidden="true"></svg><div id="tags" style="opacity:0" aria-hidden="true"></div>
+<i class="reg tl"></i><i class="reg tr"></i><i class="reg bl"></i><i class="reg br"></i>
+<section class="ch" id="c0" style="--h:115"><div class="b"><h1>Strata <em>– Lay Counter</em></h1><p class="mean"><b>strata</b>: layers, one on top of another</p><p>An IoT device that measures fabric while it is being laid, counts the layers and says stop.</p><p class="row"><a class="btn" href="#live">Open the dashboard</a></p></div></section>
+<section class="ch" id="c1" style="--h:130"><div><h2>Lay height was checked <em>by eye.</em></h2><p>In the cutting room, fabric is spread in layers and cut in one go. If the lay goes too high, the cut loses accuracy and fabric goes to waste.</p></div></section>
+<section class="ch" id="c2" style="--h:280"><div><h2>Now it is measured on <em>every layer.</em></h2><p>Sound goes down, bounces off the top sheet and comes back. The gap gives the height. Height divided by the thickness of one layer gives the layers.</p><div class="read" aria-hidden="true"><b id="rh">0.00</b><span>inches</span><b id="rl">0</b><span>layers</span></div></div></section>
+<section class="ch red" id="c3" style="--h:150"><div><h2>2.5 inches. <em>Stop.</em></h2><p>The buzzer sounds at the limit, so nobody has to remember to look. 2.5 inches is the industry threshold, and the limit can be customised.</p></div></section>
+<section class="ch" id="c4" style="--h:230"><div><h2>All the way <em>round.</em></h2><p>Four pine blocks hold everything. The wiring stays in the open at the back. Drag to turn it.</p></div></section>
+<section class="ch" id="c5" style="--h:260"><div><h2>Eight parts, <em>four blocks.</em></h2></div></section>
+<section class="ch" id="c6" style="--h:170"><div><h2>Drawn <em>out.</em></h2></div></section>
+<section class="ch" id="c7" style="--h:170"><div><h2>Press, lay, <em>press.</em></h2><p>One button replaces the stopwatch. The first press starts the timer, the second stops it and sends the time to the dashboard.</p><div class="read one" aria-hidden="true"><b id="rt">00:00</b><span>this lay</span></div></div></section>
+<section class="ch" id="c8" style="--h:170"><div><h2>Tap to see <em>the numbers.</em></h2><p>An NFC tag on top opens the dashboard on any phone, right at the table.</p></div><div id="phone" aria-hidden="true"><i></i><div><img src="phone-live.webp" alt=""><img src="phone-bar.webp" alt=""></div></div></section>
+</main>
+
+<div id="after">
+<section class="dark full" id="gap"><canvas aria-hidden="true"></canvas><div><h2>Know the <em>gap.</em></h2><p>Sound leaves the sensor, meets the fabric and comes back. The time it takes gives the gap.</p></div></section>
+<section class="dark" id="net"><div><div class="top"><h2>One small <em>board</em></h2><p>It listens to the sensor and the button, then tells the display, the buzzer and the cloud.</p></div><canvas aria-label="The ESP32 at the centre, linked to the sensor, button, USB lead, buzzer, LCD and ThingSpeak"></canvas></div></section>
+<section class="wide"><div class="head"><h2>On <em>the table</em></h2><p>The prototype beside a real lay during my apparel internship at Richa Co Exports.</p></div><video id="clip" src="table.mp4" muted loop playsinline autoplay aria-label="Two operators spread striped fabric layer by layer while the device stands beside the lay"></video></section>
+<section class="wide two"><div><h2>Under <em>one percent</em> of the price of a spreading machine</h2><p>It does one major job of a fabric spreading machine. That makes it a feasible solution for factories that cannot afford automatic spreading, and it saves money by preventing human counting errors and fabric wastage.</p></div><div id="cost"></div></section>
+<section class="wide" id="tease"><div class="head"><h2>The <em>dashboard</em></h2><p>Seven screens, stacked like a lay. Pick a layer to lift it out.</p></div><div id="lay7"><div class="st" aria-hidden="true"><div class="iso"></div></div><div class="ls"></div></div></section>
+<section class="wide" id="next"><div class="head"><h2>The next <em>version</em></h2><p>Not built yet: the same S shape, now as one 3D printed case with the screen, button and NFC tag on top. Two ultrasonic sensors look down at the fabric. The back comes off, a battery replaces the cable, and readings go out over Wi-Fi.</p></div><div class="pair"><canvas id="sk" aria-label="Rough sketch of the printed case, with notes: the screen moves up, one button, NFC tag, no wires outside"></canvas><div class="fw"><canvas id="fut" aria-label="3D render of the printed case turning round while its back comes off, with labels for the NFC tag, push button, screen, ultrasonic sensors, ESP32, battery, charging board and back panel"></canvas><svg id="fl" aria-hidden="true"></svg></div></div></section>
+<footer class="wide"><canvas id="last" width="900" height="560" aria-hidden="true"></canvas><div><h2>Strata <em>– Lay Counter</em></h2><p class="mean"><b>strata</b>: layers, one on top of another</p><p>By Milonee Tank, with Ayushi Chandurkar and Kaavi Ranjan. Apparel internship project, Richa Co Exports.</p><p class="row"><a class="btn" href="#live">Open the dashboard</a><a href="#home">Back to top</a></p></div></footer>
+</div>
+
+<main id="app" hidden></main><div id="toast" role="status" aria-live="polite"></div><dialog id="dlg"></dialog>
+<script src="three.min.js"></script><script src="device.js"></script><script src="config.js"></script><script src="app.js"></script><script src="extras.js"></script><script src="future.js"></script><script src="story.js"></script></body></html>
